@@ -1,0 +1,239 @@
+:root {
+  font-family:
+    Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  color: #172033;
+  background: #e8ebf0;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-width: 320px;
+  min-height: 100%;
+  margin: 0;
+}
+
+button,
+select {
+  font: inherit;
+}
+
+button {
+  min-height: 36px;
+  padding: 0 12px;
+  color: #172033;
+  background: #ffffff;
+  border: 1px solid #cbd2dc;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: default;
+  opacity: 0.45;
+}
+
+.app-shell {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  padding: 12px;
+}
+
+.debug-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: min(100%, 560px);
+  margin-bottom: 10px;
+  gap: 8px;
+}
+
+.debug-toolbar label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.debug-toolbar select {
+  min-height: 36px;
+  padding: 0 8px;
+  background: #ffffff;
+  border: 1px solid #cbd2dc;
+  border-radius: 8px;
+}
+
+.export-button {
+  margin-left: auto;
+}
+
+.game-frame {
+  position: relative;
+  width: min(calc(100vw - 24px), calc((100vh - 90px) * 0.5625));
+  aspect-ratio: 9 / 16;
+  overflow: hidden;
+  background: #f7f8fa;
+  border: 1px solid #ccd2dc;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgb(20 29 44 / 12%);
+}
+
+.game-header {
+  position: absolute;
+  z-index: 50;
+  top: 0;
+  left: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  height: 8%;
+  padding: 0 5%;
+  color: #172033;
+  background: #ffffff;
+  border-bottom: 1px solid #dfe4ea;
+}
+
+.game-header strong {
+  font-size: clamp(14px, 2.4vh, 22px);
+}
+
+.game-status {
+  font-size: clamp(11px, 1.8vh, 16px);
+  color: #637087;
+}
+
+.game-board {
+  position: absolute;
+  inset: 8% 0 0;
+  overflow: hidden;
+  background: #eef1f5;
+}
+
+.game-entity {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  overflow: visible;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  transform-origin: center;
+  touch-action: manipulation;
+}
+
+.game-entity:focus-visible {
+  outline: 3px solid #356df3;
+  outline-offset: 3px;
+}
+
+.asset-image,
+.asset-placeholder {
+  width: 100%;
+  height: 100%;
+}
+
+.asset-image {
+  display: block;
+  object-fit: contain;
+  pointer-events: none;
+  user-select: none;
+}
+
+.asset-placeholder {
+  display: grid;
+  place-items: center;
+  padding: 4px;
+  color: #ffffff;
+  text-align: center;
+  font-size: clamp(8px, 1.25vh, 12px);
+  line-height: 1.1;
+  overflow-wrap: anywhere;
+  background: #df2f92;
+  border: 2px dashed #ffffff;
+}
+
+.hit-counter {
+  position: absolute;
+  right: -6px;
+  bottom: -6px;
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 800;
+  background: #172033;
+  border-radius: 50%;
+}
+
+.message-panel {
+  position: absolute;
+  z-index: 100;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 12%;
+  background: rgb(15 22 35 / 52%);
+}
+
+.message-card {
+  width: 100%;
+  padding: 24px;
+  text-align: center;
+  background: #ffffff;
+  border-radius: 16px;
+}
+
+.message-card h2 {
+  margin: 0 0 8px;
+}
+
+.message-card p {
+  margin: 0 0 18px;
+  color: #637087;
+}
+
+.message-card button {
+  min-width: 120px;
+  min-height: 44px;
+}
+
+@media (max-width: 560px) {
+  .app-shell {
+    padding: 0;
+  }
+
+  .debug-toolbar {
+    width: 100%;
+    padding: 8px;
+    margin: 0;
+    overflow-x: auto;
+    background: #ffffff;
+  }
+
+  .debug-toolbar label {
+    font-size: 13px;
+  }
+
+  .debug-toolbar button {
+    min-width: max-content;
+  }
+
+  .game-frame {
+    width: min(100vw, calc((100vh - 52px) * 0.5625));
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+  }
+}

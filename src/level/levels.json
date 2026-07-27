@@ -1,0 +1,638 @@
+[
+  {
+    "id": 1,
+    "name": "Sample 01",
+    "entities": [
+      {
+        "id": "target_1",
+        "kind": "target",
+        "assetId": "game.target",
+        "transform": { "x": 0.5, "y": 0.5, "width": 0.2, "height": 0.1125 }
+      }
+    ],
+    "metadata": { "difficulty": 1, "notes": "Replace this sample level." }
+  },
+  {
+    "id": 2,
+    "name": "Sample 02",
+    "entities": [
+      {
+        "id": "target_1",
+        "kind": "target",
+        "assetId": "game.target",
+        "transform": { "x": 0.35, "y": 0.5, "width": 0.18, "height": 0.10125 }
+      },
+      {
+        "id": "target_2",
+        "kind": "target",
+        "assetId": "game.target",
+        "transform": { "x": 0.65, "y": 0.5, "width": 0.18, "height": 0.10125 }
+      }
+    ],
+    "metadata": { "difficulty": 2 }
+  },
+  {
+    "id": 3,
+    "name": "Sample 03",
+    "entities": [
+      {
+        "id": "target_1",
+        "kind": "target",
+        "assetId": "game.target",
+        "transform": { "x": 0.5, "y": 0.32, "width": 0.17, "height": 0.095625 }
+      },
+      {
+        "id": "target_2",
+        "kind": "target",
+        "assetId": "game.target",
+        "transform": { "x": 0.32, "y": 0.62, "width": 0.17, "height": 0.095625 }
+      },
+      {
+        "id": "target_3",
+        "kind": "target",
+        "assetId": "game.target",
+        "transform": { "x": 0.68, "y": 0.62, "width": 0.17, "height": 0.095625 }
+      }
+    ],
+    "metadata": { "difficulty": 3 }
+  },
+  {
+    "id": 4,
+    "name": "Sample 04",
+    "entities": [
+      {
+        "id": "target_1",
+        "kind": "target",
+        "assetId": "game.target",
+        "transform": { "x": 0.3, "y": 0.35, "width": 0.16, "height": 0.09 }
+      },
+      {
+        "id": "target_2",
+        "kind": "target",
+        "assetId": "game.target",
+        "transform": { "x": 0.7, "y": 0.35, "width": 0.16, "height": 0.09 }
+      },
+      {
+        "id": "target_3",
+        "kind": "target",
+        "assetId": "game.target",
+        "transform": { "x": 0.3, "y": 0.68, "width": 0.16, "height": 0.09 }
+      },
+      {
+        "id": "target_4",
+        "kind": "target",
+        "assetId": "game.target",
+        "transform": { "x": 0.7, "y": 0.68, "width": 0.16, "height": 0.09 }
+      }
+    ],
+    "metadata": { "difficulty": 4 }
+  },
+  {
+    "id": 5,
+    "name": "Sample 05",
+    "entities": [
+      {
+        "id": "target_1",
+        "kind": "target",
+        "assetId": "game.target",
+        "transform": { "x": 0.5, "y": 0.3, "width": 0.18, "height": 0.10125, "rotation": 15 }
+      },
+      {
+        "id": "target_2",
+        "kind": "target",
+        "assetId": "game.target",
+        "transform": { "x": 0.25, "y": 0.52, "width": 0.18, "height": 0.10125, "rotation": -10 }
+      },
+      {
+        "id": "target_3",
+        "kind": "target",
+        "assetId": "game.target",
+        "transform": { "x": 0.75, "y": 0.52, "width": 0.18, "height": 0.10125, "rotation": 10 }
+      },
+      {
+        "id": "target_4",
+        "kind": "target",
+        "assetId": "game.target",
+        "transform": { "x": 0.5, "y": 0.73, "width": 0.18, "height": 0.10125, "rotation": -15 }
+      }
+    ],
+    "metadata": { "difficulty": 5 }
+  },
+  {
+    "id": 6,
+    "name": "Sample Lock 01",
+    "entities": [
+      {
+        "id": "lock_1",
+        "kind": "obstacle",
+        "assetId": "obstacle.lock",
+        "transform": { "x": 0.5, "y": 0.36, "width": 0.16, "height": 0.09 },
+        "properties": { "obstacleType": "lock" }
+      },
+      {
+        "id": "target_1",
+        "kind": "target",
+        "assetId": "game.target",
+        "transform": { "x": 0.5, "y": 0.62, "width": 0.2, "height": 0.1125 },
+        "properties": { "lockedBy": "lock_1" }
+      }
+    ],
+    "metadata": { "difficulty": 6 }
+  },
+  {
+    "id": 7,
+    "name": "Sample Lock 02",
+    "entities": [
+      {
+        "id": "lock_1",
+        "kind": "obstacle",
+        "assetId": "obstacle.lock",
+        "transform": { "x": 0.5, "y": 0.48, "width": 0.15, "height": 0.084375 },
+        "properties": { "obstacleType": "lock" }
+      },
+      {
+        "id": "target_1",
+        "kind": "target",
+        "assetId": "game.target",
+        "transform": { "x": 0.3, "y": 0.35, "width": 0.17, "height": 0.095625 },
+        "properties": { "lockedBy": "lock_1" }
+      },
+      {
+        "id": "target_2",
+        "kind": "target",
+        "assetId": "game.target",
+        "transform": { "x": 0.7, "y": 0.63, "width": 0.17, "height": 0.095625 },
+        "properties": { "lockedBy": "lock_1" }
+      }
+    ],
+    "metadata": { "difficulty": 7 }
+  },
+  {
+    "id": 8,
+    "name": "Sample Lock 03",
+    "entities": [
+      {
+        "id": "lock_1",
+        "kind": "obstacle",
+        "assetId": "obstacle.lock",
+        "transform": { "x": 0.5, "y": 0.5, "width": 0.14, "height": 0.07875 },
+        "properties": { "obstacleType": "lock", "hitPoints": 2 }
+      },
+      {
+        "id": "target_1",
+        "kind": "target",
+        "assetId": "game.target",
+        "transform": { "x": 0.28, "y": 0.32, "width": 0.15, "height": 0.084375 },
+        "properties": { "lockedBy": "lock_1" }
+      },
+      {
+        "id": "target_2",
+        "kind": "target",
+        "assetId": "game.target",
+        "transform": { "x": 0.72, "y": 0.32, "width": 0.15, "height": 0.084375 },
+        "properties": { "lockedBy": "lock_1" }
+      },
+      {
+        "id": "target_3",
+        "kind": "target",
+        "assetId": "game.target",
+        "transform": { "x": 0.5, "y": 0.72, "width": 0.15, "height": 0.084375 },
+        "properties": { "lockedBy": "lock_1" }
+      }
+    ],
+    "metadata": { "difficulty": 8 }
+  },
+  {
+    "id": 9,
+    "name": "Sample Hits 01",
+    "entities": [
+      {
+        "id": "target_1",
+        "kind": "target",
+        "assetId": "game.target",
+        "transform": { "x": 0.35, "y": 0.5, "width": 0.2, "height": 0.1125 },
+        "properties": { "hitPoints": 2 }
+      },
+      {
+        "id": "target_2",
+        "kind": "target",
+        "assetId": "game.target",
+        "transform": { "x": 0.65, "y": 0.5, "width": 0.2, "height": 0.1125 }
+      }
+    ],
+    "metadata": { "difficulty": 9 }
+  },
+  {
+    "id": 10,
+    "name": "Sample Hits 02",
+    "entities": [
+      {
+        "id": "target_1",
+        "kind": "target",
+        "assetId": "game.target",
+        "transform": { "x": 0.5, "y": 0.32, "width": 0.18, "height": 0.10125 },
+        "properties": { "hitPoints": 3 }
+      },
+      {
+        "id": "target_2",
+        "kind": "target",
+        "assetId": "game.target",
+        "transform": { "x": 0.3, "y": 0.65, "width": 0.18, "height": 0.10125 },
+        "properties": { "hitPoints": 2 }
+      },
+      {
+        "id": "target_3",
+        "kind": "target",
+        "assetId": "game.target",
+        "transform": { "x": 0.7, "y": 0.65, "width": 0.18, "height": 0.10125 }
+      }
+    ],
+    "metadata": { "difficulty": 10 }
+  },
+  {
+    "id": 11,
+    "name": "Sample Hazard 01",
+    "entities": [
+      {
+        "id": "target_1",
+        "kind": "target",
+        "assetId": "game.target",
+        "transform": { "x": 0.3, "y": 0.5, "width": 0.18, "height": 0.10125 }
+      },
+      {
+        "id": "hazard_1",
+        "kind": "obstacle",
+        "assetId": "obstacle.hazard",
+        "transform": { "x": 0.7, "y": 0.5, "width": 0.18, "height": 0.10125 },
+        "properties": { "obstacleType": "hazard" }
+      }
+    ],
+    "metadata": { "difficulty": 11 }
+  },
+  {
+    "id": 12,
+    "name": "Sample Hazard 02",
+    "entities": [
+      {
+        "id": "target_1",
+        "kind": "target",
+        "assetId": "game.target",
+        "transform": { "x": 0.25, "y": 0.35, "width": 0.16, "height": 0.09 }
+      },
+      {
+        "id": "target_2",
+        "kind": "target",
+        "assetId": "game.target",
+        "transform": { "x": 0.75, "y": 0.65, "width": 0.16, "height": 0.09 }
+      },
+      {
+        "id": "hazard_1",
+        "kind": "obstacle",
+        "assetId": "obstacle.hazard",
+        "transform": { "x": 0.5, "y": 0.5, "width": 0.18, "height": 0.10125 },
+        "properties": { "obstacleType": "hazard" }
+      }
+    ],
+    "metadata": { "difficulty": 12 }
+  },
+  {
+    "id": 13,
+    "name": "Sample Mixed 01",
+    "entities": [
+      {
+        "id": "lock_1",
+        "kind": "obstacle",
+        "assetId": "obstacle.lock",
+        "transform": { "x": 0.5, "y": 0.26, "width": 0.15, "height": 0.084375 },
+        "properties": { "obstacleType": "lock" }
+      },
+      {
+        "id": "target_1",
+        "kind": "target",
+        "assetId": "game.target",
+        "transform": { "x": 0.28, "y": 0.52, "width": 0.17, "height": 0.095625 },
+        "properties": { "lockedBy": "lock_1" }
+      },
+      {
+        "id": "target_2",
+        "kind": "target",
+        "assetId": "game.target",
+        "transform": { "x": 0.72, "y": 0.52, "width": 0.17, "height": 0.095625 }
+      },
+      {
+        "id": "hazard_1",
+        "kind": "obstacle",
+        "assetId": "obstacle.hazard",
+        "transform": { "x": 0.5, "y": 0.73, "width": 0.15, "height": 0.084375 },
+        "properties": { "obstacleType": "hazard" }
+      }
+    ],
+    "metadata": { "difficulty": 13 }
+  },
+  {
+    "id": 14,
+    "name": "Sample Mixed 02",
+    "entities": [
+      {
+        "id": "lock_1",
+        "kind": "obstacle",
+        "assetId": "obstacle.lock",
+        "transform": { "x": 0.25, "y": 0.28, "width": 0.14, "height": 0.07875 },
+        "properties": { "obstacleType": "lock" }
+      },
+      {
+        "id": "target_1",
+        "kind": "target",
+        "assetId": "game.target",
+        "transform": { "x": 0.25, "y": 0.55, "width": 0.17, "height": 0.095625 },
+        "properties": { "lockedBy": "lock_1", "hitPoints": 2 }
+      },
+      {
+        "id": "target_2",
+        "kind": "target",
+        "assetId": "game.target",
+        "transform": { "x": 0.72, "y": 0.3, "width": 0.17, "height": 0.095625 }
+      },
+      {
+        "id": "target_3",
+        "kind": "target",
+        "assetId": "game.target",
+        "transform": { "x": 0.72, "y": 0.68, "width": 0.17, "height": 0.095625 }
+      },
+      {
+        "id": "hazard_1",
+        "kind": "obstacle",
+        "assetId": "obstacle.hazard",
+        "transform": { "x": 0.5, "y": 0.5, "width": 0.14, "height": 0.07875 },
+        "properties": { "obstacleType": "hazard" }
+      }
+    ],
+    "metadata": { "difficulty": 14 }
+  },
+  {
+    "id": 15,
+    "name": "Sample Mixed 03",
+    "entities": [
+      {
+        "id": "lock_1",
+        "kind": "obstacle",
+        "assetId": "obstacle.lock",
+        "transform": { "x": 0.5, "y": 0.5, "width": 0.14, "height": 0.07875 },
+        "properties": { "obstacleType": "lock", "hitPoints": 2 }
+      },
+      {
+        "id": "target_1",
+        "kind": "target",
+        "assetId": "game.target",
+        "transform": { "x": 0.25, "y": 0.3, "width": 0.15, "height": 0.084375 },
+        "properties": { "lockedBy": "lock_1" }
+      },
+      {
+        "id": "target_2",
+        "kind": "target",
+        "assetId": "game.target",
+        "transform": { "x": 0.75, "y": 0.3, "width": 0.15, "height": 0.084375 },
+        "properties": { "lockedBy": "lock_1" }
+      },
+      {
+        "id": "target_3",
+        "kind": "target",
+        "assetId": "game.target",
+        "transform": { "x": 0.25, "y": 0.7, "width": 0.15, "height": 0.084375 }
+      },
+      {
+        "id": "target_4",
+        "kind": "target",
+        "assetId": "game.target",
+        "transform": { "x": 0.75, "y": 0.7, "width": 0.15, "height": 0.084375 }
+      }
+    ],
+    "metadata": { "difficulty": 15 }
+  },
+  {
+    "id": 16,
+    "name": "Sample Advanced 01",
+    "entities": [
+      {
+        "id": "target_1",
+        "kind": "target",
+        "assetId": "game.target",
+        "transform": { "x": 0.5, "y": 0.22, "width": 0.15, "height": 0.084375 },
+        "properties": { "hitPoints": 2 }
+      },
+      {
+        "id": "target_2",
+        "kind": "target",
+        "assetId": "game.target",
+        "transform": { "x": 0.22, "y": 0.5, "width": 0.15, "height": 0.084375 }
+      },
+      {
+        "id": "target_3",
+        "kind": "target",
+        "assetId": "game.target",
+        "transform": { "x": 0.78, "y": 0.5, "width": 0.15, "height": 0.084375 }
+      },
+      {
+        "id": "target_4",
+        "kind": "target",
+        "assetId": "game.target",
+        "transform": { "x": 0.5, "y": 0.78, "width": 0.15, "height": 0.084375 },
+        "properties": { "hitPoints": 2 }
+      },
+      {
+        "id": "hazard_1",
+        "kind": "obstacle",
+        "assetId": "obstacle.hazard",
+        "transform": { "x": 0.5, "y": 0.5, "width": 0.14, "height": 0.07875 },
+        "properties": { "obstacleType": "hazard" }
+      }
+    ],
+    "metadata": { "difficulty": 16 }
+  },
+  {
+    "id": 17,
+    "name": "Sample Advanced 02",
+    "entities": [
+      {
+        "id": "lock_1",
+        "kind": "obstacle",
+        "assetId": "obstacle.lock",
+        "transform": { "x": 0.5, "y": 0.2, "width": 0.14, "height": 0.07875 },
+        "properties": { "obstacleType": "lock" }
+      },
+      {
+        "id": "target_1",
+        "kind": "target",
+        "assetId": "game.target",
+        "transform": { "x": 0.25, "y": 0.4, "width": 0.15, "height": 0.084375 },
+        "properties": { "lockedBy": "lock_1", "hitPoints": 2 }
+      },
+      {
+        "id": "target_2",
+        "kind": "target",
+        "assetId": "game.target",
+        "transform": { "x": 0.75, "y": 0.4, "width": 0.15, "height": 0.084375 },
+        "properties": { "lockedBy": "lock_1", "hitPoints": 2 }
+      },
+      {
+        "id": "target_3",
+        "kind": "target",
+        "assetId": "game.target",
+        "transform": { "x": 0.5, "y": 0.72, "width": 0.17, "height": 0.095625 }
+      },
+      {
+        "id": "hazard_1",
+        "kind": "obstacle",
+        "assetId": "obstacle.hazard",
+        "transform": { "x": 0.5, "y": 0.48, "width": 0.14, "height": 0.07875 },
+        "properties": { "obstacleType": "hazard" }
+      }
+    ],
+    "metadata": { "difficulty": 17 }
+  },
+  {
+    "id": 18,
+    "name": "Sample Advanced 03",
+    "entities": [
+      {
+        "id": "lock_1",
+        "kind": "obstacle",
+        "assetId": "obstacle.lock",
+        "transform": { "x": 0.32, "y": 0.25, "width": 0.13, "height": 0.073125 },
+        "properties": { "obstacleType": "lock" }
+      },
+      {
+        "id": "target_1",
+        "kind": "target",
+        "assetId": "game.target",
+        "transform": { "x": 0.32, "y": 0.52, "width": 0.15, "height": 0.084375 },
+        "properties": { "lockedBy": "lock_1" }
+      },
+      {
+        "id": "target_2",
+        "kind": "target",
+        "assetId": "game.target",
+        "transform": { "x": 0.68, "y": 0.25, "width": 0.15, "height": 0.084375 },
+        "properties": { "hitPoints": 2 }
+      },
+      {
+        "id": "target_3",
+        "kind": "target",
+        "assetId": "game.target",
+        "transform": { "x": 0.68, "y": 0.72, "width": 0.15, "height": 0.084375 },
+        "properties": { "hitPoints": 2 }
+      },
+      {
+        "id": "hazard_1",
+        "kind": "obstacle",
+        "assetId": "obstacle.hazard",
+        "transform": { "x": 0.5, "y": 0.58, "width": 0.13, "height": 0.073125 },
+        "properties": { "obstacleType": "hazard" }
+      }
+    ],
+    "metadata": { "difficulty": 18 }
+  },
+  {
+    "id": 19,
+    "name": "Sample Advanced 04",
+    "entities": [
+      {
+        "id": "lock_1",
+        "kind": "obstacle",
+        "assetId": "obstacle.lock",
+        "transform": { "x": 0.5, "y": 0.5, "width": 0.13, "height": 0.073125 },
+        "properties": { "obstacleType": "lock", "hitPoints": 2 }
+      },
+      {
+        "id": "target_1",
+        "kind": "target",
+        "assetId": "game.target",
+        "transform": { "x": 0.2, "y": 0.28, "width": 0.14, "height": 0.07875 },
+        "properties": { "lockedBy": "lock_1" }
+      },
+      {
+        "id": "target_2",
+        "kind": "target",
+        "assetId": "game.target",
+        "transform": { "x": 0.8, "y": 0.28, "width": 0.14, "height": 0.07875 },
+        "properties": { "lockedBy": "lock_1" }
+      },
+      {
+        "id": "target_3",
+        "kind": "target",
+        "assetId": "game.target",
+        "transform": { "x": 0.2, "y": 0.72, "width": 0.14, "height": 0.07875 }
+      },
+      {
+        "id": "target_4",
+        "kind": "target",
+        "assetId": "game.target",
+        "transform": { "x": 0.8, "y": 0.72, "width": 0.14, "height": 0.07875 }
+      },
+      {
+        "id": "hazard_1",
+        "kind": "obstacle",
+        "assetId": "obstacle.hazard",
+        "transform": { "x": 0.5, "y": 0.25, "width": 0.13, "height": 0.073125 },
+        "properties": { "obstacleType": "hazard" }
+      }
+    ],
+    "metadata": { "difficulty": 19 }
+  },
+  {
+    "id": 20,
+    "name": "Sample Final",
+    "entities": [
+      {
+        "id": "lock_1",
+        "kind": "obstacle",
+        "assetId": "obstacle.lock",
+        "transform": { "x": 0.5, "y": 0.18, "width": 0.13, "height": 0.073125 },
+        "properties": { "obstacleType": "lock", "hitPoints": 3 }
+      },
+      {
+        "id": "target_1",
+        "kind": "target",
+        "assetId": "game.target",
+        "transform": { "x": 0.25, "y": 0.35, "width": 0.14, "height": 0.07875 },
+        "properties": { "lockedBy": "lock_1", "hitPoints": 2 }
+      },
+      {
+        "id": "target_2",
+        "kind": "target",
+        "assetId": "game.target",
+        "transform": { "x": 0.75, "y": 0.35, "width": 0.14, "height": 0.07875 },
+        "properties": { "lockedBy": "lock_1", "hitPoints": 2 }
+      },
+      {
+        "id": "target_3",
+        "kind": "target",
+        "assetId": "game.target",
+        "transform": { "x": 0.25, "y": 0.7, "width": 0.14, "height": 0.07875 },
+        "properties": { "hitPoints": 2 }
+      },
+      {
+        "id": "target_4",
+        "kind": "target",
+        "assetId": "game.target",
+        "transform": { "x": 0.75, "y": 0.7, "width": 0.14, "height": 0.07875 },
+        "properties": { "hitPoints": 2 }
+      },
+      {
+        "id": "hazard_1",
+        "kind": "obstacle",
+        "assetId": "obstacle.hazard",
+        "transform": { "x": 0.5, "y": 0.48, "width": 0.13, "height": 0.073125 },
+        "properties": { "obstacleType": "hazard" }
+      },
+      {
+        "id": "hazard_2",
+        "kind": "obstacle",
+        "assetId": "obstacle.hazard",
+        "transform": { "x": 0.5, "y": 0.75, "width": 0.13, "height": 0.073125 },
+        "properties": { "obstacleType": "hazard" }
+      }
+    ],
+    "metadata": { "difficulty": 20, "notes": "Replace with the real final level." }
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "gameId": "replace_me",
+  "title": "Mechanic Prototype",
+  "designWidth": 1080,
+  "designHeight": 1920,
+  "orientation": "portrait",
+  "startingLevel": 1,
+  "levelCount": 20,
+  "maxObstacleTypes": 2,
+  "effectsEnabled": false,
+  "animationsEnabled": false
+}

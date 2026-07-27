@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "assets": {
+    "game.target": {
+      "path": "/assets/gameplay/replace_target.png",
+      "type": "sprite",
+      "pivot": [0.5, 0.5],
+      "required": false,
+      "notes": "Replace with the supplied gameplay sprite."
+    },
+    "obstacle.lock": {
+      "path": "/assets/obstacles/replace_lock.png",
+      "type": "sprite",
+      "pivot": [0.5, 0.5],
+      "required": false,
+      "notes": "Sample obstacle 1."
+    },
+    "obstacle.hazard": {
+      "path": "/assets/obstacles/replace_hazard.png",
+      "type": "sprite",
+      "pivot": [0.5, 0.5],
+      "required": false,
+      "notes": "Sample obstacle 2."
+    },
+    "ui.next": {
+      "path": "/assets/ui/replace_next_button.png",
+      "type": "ui",
+      "pivot": [0.5, 0.5],
+      "required": false,
+      "notes": "Optional. The sample uses a normal HTML button until replaced."
+    }
+  }
+}
